@@ -1,0 +1,86 @@
+# ==============================================
+# STM32 CubeIDE + VSCode 嵌入式通用 .gitignore
+# ==============================================
+
+# ---------- VSCode 本地缓存 & 个人配置 ----------
+.vscode/.cache/
+.vscode/ipch/
+.vscode/extensions/
+.vscode/settings.json.user
+.vscode/tasks.json.user
+.vscode/c_cpp_properties.json.user
+.vscode/launch.json.user
+*.code-workspace
+*.launch
+*.log.vscode
+
+# ---------- CubeIDE 编译输出 & 中间文件 ----------
+Debug/
+Release/
+build/
+cmake-build-*
+
+*.o
+*.d
+*.su
+*.si
+*.crf
+*.dep
+*.lst
+*.map
+
+# 固件镜像、临时输出
+*.elf
+*.axf
+*.out
+*.srec
+*.hex
+*.bin
+*.hex.bak
+*.bin.bak
+
+# CubeMX 缓存与备份
+STM32CubeMX/.mxproject.cache
+*.ioc.bak
+
+# 个人本地工程配置（共享工程保留不带 .user 的）
+.cproject.user
+.project.user
+.launch
+
+# ---------- CubeIDE 隐藏缓存目录 ----------
+.metadata/
+.cubeide/
+.stm32cubemx/
+.settings/
+
+# 芯片包、示例（一般不放进仓库）
+STM32CubeIDE/
+STM32Cube_FW_*/Drivers/*/Examples/
+STM32Cube_FW_*/Middlewares/*/Examples/
+
+# ---------- OS 系统垃圾 ----------
+Thumbs.db
+.DS_Store
+._*
+*.tmp
+*.swp
+*~
+~$*
+
+# ---------- 调试 / 烧录工具 ----------
+*.stlink-log
+openocd.log
+*.cfg.user
+gdb.txt
+core.*
+
+# ---------- 文档、压缩包、个人脚本备份 ----------
+*.pdf.bak
+*.docx
+*.xlsx
+*.zip
+*.rar
+*.tar.gz
+*.sh.user
+*.bat.user
